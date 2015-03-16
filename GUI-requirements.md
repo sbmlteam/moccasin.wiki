@@ -1,2 +1,38 @@
 This page is a list of requirements for a GUI for MOCCASIN.
 
+# Initial functionality
+
+- Input filename (Browse/enter path to matlab script)
+
+- Select options (check boxes would seem most appropriate)
+
+      1. Output variables as parameters OR species (default).
+      1. Output SBML with rate rules (default) OR SBML with reactions. 
+
+- Output filename (browse/enter xml filename)
+
+- Run button
+
+## Notes
+
+To start with this could literal be two fields for filenames; two checkboxes and a Run button.
+Being able to browse for input would be the first step; extending this to being able to enter the input as text would be the next improvement.
+
+# First advance functionality
+
+- When the conversion has happened; having the xml pop up as a text window which the user can choose whether to save or not rather than always saving a file.
+
+- There are further options that would display parsing output - we could have this as an option and scroll the output past people so they see we are doing something.
+
+- Progress indicator of some sort is always helpful; since once we get bigger files we may well have a time delay between pressing Run and getting output. This could be just scrolling the output past.
+
+
+# Future functionality
+
+- Models may well have variables that should be interpreted as species that take part in reactions and others that are species that don't take part in reactions (boundaryCondition in SBML) and others that are parameters since they do not represent a biochemical species. This is information that we would probably need the user to actually tell us - as it is in no way obvious from ode equations. I would envisage that our first window has an "Advance features" button which can be selected once the input model is available. This would then bring up another window that listed the variables found within the model and provided the user with the opportunity to say - this should be a species, this should be a parameter, this should be a compartment. Of course we would need the functionality within our conversion to distinguish this but it would the ultimate goal. Note: SBToolbox2 does this i.e. asks users to specify the sbml class of each of the variables.
+
+- Other advanced features that would require the user to decide things (once we have the functionlaity to do this_ would be
+    1. do you want initial assignments or shall we calculate them for you
+    1. do you want functionDefinitions
+    1. the can of worms that is units (would go with asking the user to specify when being asked to identify species/parameters etc)
+
