@@ -30,3 +30,6 @@ This is a hard one but it does need to be considered.
 
 Allow users to assign units to things and make these consistent with the produced SBML.
 
+### 5. Models spread over multiple files
+
+MATLAB scoping means that a file may refer to functions in files within the same directory. We have examples of user models that use this facility to split the model code between multiple files.
