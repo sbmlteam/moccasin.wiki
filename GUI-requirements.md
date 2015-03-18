@@ -31,7 +31,7 @@ Being able to browse for input would be the first step; extending this to being 
 
 - Models may well have variables that should be interpreted as species that take part in reactions and others that are species that don't take part in reactions (boundaryCondition in SBML) and others that are parameters since they do not represent a biochemical species. This is information that we would probably need the user to actually tell us - as it is in no way obvious from ode equations. I would envisage that our first window has an "Advanced features" button which can be selected once the input model is available. This would then bring up another window that listed the variables found within the model and provided the user with the opportunity to say - this should be a species, this should be a parameter, this should be a compartment. Of course we would need the functionality within our conversion to distinguish this but it would the ultimate goal. Note: SBToolbox2 does this i.e. asks users to specify the SBML class of each of the variables.
 
-- Models may be spread over multiple files. We should bear in mind the possibility that a user would supply a model by specifying a main file and a directory containing other files.
+- Models may be spread over multiple files. We should bear in mind the possibility that a user would supply a model by specifying a main file and a directory containing other files. This could be extended to a situation where we parse the given files and then report unidentified functions and ask the user to point to their location.
 
 
 - Other advanced features that would require the user to decide things (once we have the functionality to do this would be
