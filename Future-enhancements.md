@@ -32,4 +32,4 @@ Allow users to assign units to things and make these consistent with the produce
 
 ### 5. Models spread over multiple files
 
-MATLAB scoping means that a file may refer to functions in files within the same directory. We have examples of user models that use this facility to split the model code between multiple files.
+MATLAB scoping means that a file may refer to functions in files within the same directory. We have examples of user models that use this facility to split the model code between multiple files. It is also possible that files may refer to functions that exist elsewhere on the user's MATLAB path. We need to consider this possibility.
