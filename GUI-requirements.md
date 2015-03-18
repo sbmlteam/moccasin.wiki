@@ -18,7 +18,7 @@ This page is a list of requirements for a GUI for MOCCASIN.
 To start with this could literal be two fields for filenames; two checkboxes and a Run button.
 Being able to browse for input would be the first step; extending this to being able to enter the input as text would be the next improvement.
 
-# First advance functionality
+# First advanced functionality
 
 - When the conversion has happened; having the xml pop up as a text window which the user can choose whether to save or not rather than always saving a file.
 
