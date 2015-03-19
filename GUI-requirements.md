@@ -6,18 +6,14 @@ This page is a list of requirements for a GUI for MOCCASIN.
 
 - Basic application window split into two halves: an upper half and a lower half.  In-between the two halves there is a progress bar, and buttons with options.
 
-- Input filename (Browse/enter path to matlab script)
-
-- Display the file the user selected in the upper half of the window.
-
-- Select options (check boxes would seem most appropriate)
-
+- Sequence of events during user interaction:
+  - Input filename (Browse/enter path to matlab script)
+  - Display the file the user selected in the upper half of the window.
+  - Select options (check boxes would seem most appropriate)
       1. Output variables as parameters OR species (default).
       1. Output SBML with rate rules (default) OR SBML with reactions. 
-
-- Run button
-
-- Save file (browse/enter xml filename).  If user quits without saving, show them a warning.
+  - Run button
+  - Save file (browse/enter xml filename).  If user quits without saving, show them a warning.
 
 ## Notes
 
