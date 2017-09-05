@@ -1,9 +1,15 @@
 The following is the process followed for doing a new release of MOCCASIN:
 
-* Update NEWS.txt
-* Update README.md
-* Commit all changes to branch `master`
-* Do release on github
-* Make zenodo release
-* Get Zenodo release DOI
-* Update README.md in 2 places where Zenodo DOI is mentioned
+1. Update version number in `moccasin/version.py`
+2. Update `AUTHORS.md` if appropriate
+3. Update `NEWS.txt`
+4. Update `README.md`
+5. Commit all changes to branch `master`. Remember to reference GitHub issues if they are fixed, and use the [special keywords understood by GitHub](https://help.github.com/articles/closing-issues-using-keywords/) to help close issues if appropriate.
+6. Do release on GitHub
+7. Test the release
+8. Make zenodo release
+9. Get Zenodo release DOI
+10. Update README.md in 2 places where Zenodo DOI is mentioned
+11. Announce on moccasin-dev@googlegroups.com
+12. Announce on sbml-discuss and sbml-interoperability if it is a major release
+13. Add a link in the news box on sbml.org
