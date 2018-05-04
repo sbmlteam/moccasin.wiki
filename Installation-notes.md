@@ -1,17 +1,23 @@
-## Ubuntu 14
+(Notes from Mike Hucka.)  These are the steps I took to install Moccasin on different platforms.  These are more or less minimal installations.  In all cases, I used [Parallels Desktop](https://www.parallels.com) version 13.
 
-First, I had to make sure to update pip:
+## Ubuntu 16.04
 
-```
-python3 -m pip install --upgrade pip
-```
-
-I also had to install a number of libraries.  Here are the ones I wrote notes about, although there may have been a few more that I installed while struggling to figure out the names and versions of the different libraries that were needed to allow wxPython to build:
-
-```
-apt-get install libgtk-3-0 libgtk-3-dev 
-apt-get install libtiff5 libtiff5-dev 
-apt-get install mesa-utils freeglut3-dev
-apt-get install libsdl2-2.0 libsdl2-dev
-apt-get install gstreamer1.0
-```
+1. Install a basic Ubuntu 16.04 distribution in a fresh virtual machine
+2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
+3. Start the Ubuntu VM
+4. Log in
+5. Do post-installation updates using Ubuntu's software updater
+6. Reboot & log in again
+7. Start a terminal shell
+8. Install git, Python 3 and pip: `sudo apt-get install git python3-pip`
+9. Install certain system packages needed by wxPython 4 that are not installed automatically:
+    ```csh
+    sudo apt-get install -y build-essential libwebkit2gtk-4.0-dev libgstreamer-plugins-base1.0-dev freeglut3-dev libsdl2-dev libtiff5-dev
+    ```
+10. Reboot & log in again
+11. Do the Moccasin installation:
+    ```csh
+    git clone https://github.com/sbmlteam/moccasin.git
+    cd moccasin
+    sudo pip install .
+    ```
