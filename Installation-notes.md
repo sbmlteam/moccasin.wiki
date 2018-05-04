@@ -4,7 +4,7 @@
 
 1. Install a basic Ubuntu 16.04 distribution in a fresh virtual machine
 2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
-3. Start the Ubuntu VM
+3. Reboot
 4. Log in
 5. Do post-installation updates using Ubuntu's software updater
 6. Reboot & log in again
