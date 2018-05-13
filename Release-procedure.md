@@ -1,6 +1,6 @@
 The following is the process followed for doing a new release of MOCCASIN:
 
-1. Update version number in `moccasin/version.py`
+1. Update version number in `moccasin/__version__.py`
 2. Update `AUTHORS.md` if appropriate
 3. Update `NEWS.txt`
 4. Update `README.md`
