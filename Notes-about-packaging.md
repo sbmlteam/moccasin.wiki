@@ -31,4 +31,4 @@ ImportError: cannot import name 'idnadata'
 
 It seems that one of the packages that MOCCASIN depends on has an import statement involving a relative path and a submodule, but this does not work in the packaged-up application produced by cx_Freeze.  The code is outside our control.
 
-It might work to clone the package in question, modify the sources ourselves to work around the issue, and then include _that_ in the MOCCASIN executable. This is perhaps feasible, but a maintenance nightmare in the long run.
+It might work to clone the package in question, modify the sources ourselves to work around the issue, and then include _that_ in the MOCCASIN executable. This is perhaps feasible, but a maintenance nightmare in the long run. Moreover, I didn't even get to testing whether wxPython would work in this scenario.
