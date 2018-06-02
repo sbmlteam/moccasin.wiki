@@ -10,3 +10,4 @@ Here are some other pages about plans for MOCCASIN:
 Developer's pages
 
 * [[Release procedure|Release procedure]]: procedure for doing MOCCASIN releases
+* [[Notes about packaging|Notes about packaging]]: notes about efforts to package up MOCCASIN
