@@ -27,6 +27,19 @@ Ubuntu does not preinstall the libraries needed by wxPython, which leads to fail
 
 ## CentOS 7
 
+CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install .` for Moccasin. 
+
+1. Install a basic CentOS distribution in a fresh virtual machine
+2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
+3. Reboot
+4. Log in
+5. Do post-installation updates: `sudo yum update -y`
+6. Reboot & log in again
+7. Start a terminal shell
+8. Install git, Python 3 and pip: `sudo apt-get install git python35-pip`
+9. Install libraries needed to build wxPython:
 ```
-yum groupinstall 'Development Tools'
+sudo yum groupinstall 'Development Tools'
+sudo yum install python35-devel mesa-libGLU-devel gtk3-devel
+sudo yum install gstreamer1-devel gstreamer1-plugins-base-devel
 ```
