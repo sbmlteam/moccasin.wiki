@@ -1,4 +1,4 @@
-(Notes from Mike Hucka.)  These are the steps I took to install Moccasin on different platforms.  These are more or less minimal installations.  In all cases, I used [Parallels Desktop](https://www.parallels.com) version 13.
+(Notes from Mike Hucka.)  These are the steps I took to install Moccasin on different platforms.  These are more or less minimal installations.  In all cases, to create virtual machines (VMs), I used [Parallels Desktop](https://www.parallels.com) version 13 running on a macOS 10.13 system.
 
 ## Ubuntu Linux (16.04, 18.04)
 
