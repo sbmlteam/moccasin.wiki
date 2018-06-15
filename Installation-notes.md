@@ -1,6 +1,8 @@
 (Notes from Mike Hucka.)  These are the steps I took to install Moccasin on different platforms.  These are more or less minimal installations.  In all cases, I used [Parallels Desktop](https://www.parallels.com) version 13.
 
-## Ubuntu 16.04
+## Ubuntu Linux (16.04, 18.04)
+
+Ubuntu does not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install .` for Moccasin.  The following is a reproducible way to create an Ubuntu environment that can be used to build Moccasin.
 
 1. Install a basic Ubuntu 16.04 distribution in a fresh virtual machine
 2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
