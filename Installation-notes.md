@@ -14,7 +14,8 @@ Ubuntu does not preinstall the libraries needed by wxPython, which leads to fail
 8. Install git, Python 3 and pip: `sudo apt-get install git python3-pip`
 9. Install certain system packages needed by wxPython 4 that are not installed automatically:
     ```csh
-    sudo apt-get install -y build-essential libwebkit2gtk-4.0-dev libgstreamer-plugins-base1.0-dev freeglut3-dev libsdl2-dev libtiff5-dev
+    sudo apt-get install -y build-essential libwebkit2gtk-4.0-dev 
+    sudo apt-get install -y libgstreamer-plugins-base1.0-dev freeglut3-dev libsdl2-dev libtiff5-dev
     ```
 10. Reboot & log in again
 11. Do the Moccasin installation:
