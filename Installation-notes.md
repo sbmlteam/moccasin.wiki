@@ -38,8 +38,8 @@ CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which lea
 7. Start a terminal shell
 8. Install git, Python 3 and pip: `sudo apt-get install git python35-pip`
 9. Install a C++ compiler and libraries needed to build wxPython:
-```
-sudo yum groupinstall 'Development Tools'
-sudo yum install python35-devel mesa-libGLU-devel gtk3-devel freeglut-dev
-sudo yum install gstreamer1-devel gstreamer1-plugins-base-devel
-```
+    ```
+    sudo yum groupinstall 'Development Tools'
+    sudo yum install python35-devel mesa-libGLU-devel gtk3-devel freeglut-dev
+    sudo yum install gstreamer1-devel gstreamer1-plugins-base-devel
+    ```
