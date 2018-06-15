@@ -2,7 +2,7 @@
 
 ## Ubuntu Linux (16.04, 18.04)
 
-Ubuntu does not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install .` for Moccasin.  The following is a reproducible way to create an Ubuntu environment that can be used to build Moccasin.
+Ubuntu does not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install` for Moccasin.  The following is a reproducible way to create an Ubuntu environment that can be used to build Moccasin.
 
 1. Install a basic Ubuntu 16.04 or 18.04 distribution in a fresh virtual machine
 2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
@@ -27,7 +27,7 @@ Ubuntu does not preinstall the libraries needed by wxPython, which leads to fail
 
 ## CentOS 7
 
-CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install .` for Moccasin. 
+CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which leads to failures when running `pip3 install` for Moccasin. 
 
 1. Install a basic CentOS distribution in a fresh virtual machine
 2. Configure your VM to have sufficient RAM and other resources. (I used 4 GB RAM, 2 cores.)
