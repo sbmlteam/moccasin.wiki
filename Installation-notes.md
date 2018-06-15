@@ -24,3 +24,9 @@ Ubuntu does not preinstall the libraries needed by wxPython, which leads to fail
     cd moccasin
     sudo pip install .
     ```
+
+## CentOS 7
+
+```
+yum groupinstall 'Development Tools'
+```
