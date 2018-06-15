@@ -42,4 +42,5 @@ CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which lea
     sudo yum groupinstall 'Development Tools'
     sudo yum install python35-devel mesa-libGLU-devel gtk3-devel freeglut-dev
     sudo yum install gstreamer1-devel gstreamer1-plugins-base-devel
+    sudo yum install webkitgtk3-devel
     ```
