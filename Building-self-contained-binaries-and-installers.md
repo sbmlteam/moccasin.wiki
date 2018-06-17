@@ -38,4 +38,5 @@ Windows is less automated at the moment.
 
 If all goes well, the steps above will produce a `.exe` in the `dist` subdirectory. Next comes adjusting the binary and building an installer:
 
-6. Using the Windows file explorer,
+6. Using the Windows file explorer, right-click on the `MOCCASIN.exe` file and view the **Properties**
+7. Switch to the **Compatibility** tab
