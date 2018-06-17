@@ -38,5 +38,6 @@ Windows is less automated at the moment.
 
 If all goes well, the steps above will produce a `.exe` in the `dist` subdirectory. Next comes adjusting the binary and building an installer:
 
-6. Using the Windows file explorer, right-click on the `MOCCASIN.exe` file and view the **Properties**
-7. Switch to the **Compatibility** tab
+6. Using the Windows file explorer, right-click on the `MOCCASIN.exe` file and select the **Properties** menu option
+7. Switch to the **Compatibility** tab in the Properties panel
+8. Check the checkbox for "Override high DPI scaling behavior" and in the pull-down menu, select **System (Enhanced)**
