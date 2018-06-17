@@ -24,3 +24,17 @@ If there are no problems, the installer will be left in the `dist` subdirectory.
 
 Windows
 -------
+
+Windows is less automated at the moment.
+
+1. Start a virtual machine for the desired operating system
+2. Start a terminal emulator shell of some kind (Mike uses [cmder](http://cmder.net))
+3. Change directory to the MOCCASIN source directory
+4. Delete the `dist` directory using something like `rd /s dist`
+5. Run this command:
+    ```
+    pyinstaller --clean pyinstaller-win32.spec
+    ````
+
+If all goes well, the steps above will produce a `.exe` in the `dist` subdirectory. Next comes adjusting the binary and building an installer:
+
