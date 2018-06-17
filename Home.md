@@ -11,6 +11,4 @@ Developer's pages
 
 * [[Building self contained binaries and installers|Building self contained binaries and installers]]: the procedure we follow to create self-contained binaries and installers
 * [[Release procedure|Release procedure]]: procedure for doing MOCCASIN releases
-
-
-* [[Notes about packaging|Notes about packaging]]: notes about efforts to package up MOCCASIN
+* [[Experiences with other packaging approaches|Experiences with other packaging approaches]]: notes about efforts to package up MOCCASIN
