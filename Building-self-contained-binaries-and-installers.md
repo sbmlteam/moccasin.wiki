@@ -10,6 +10,8 @@ Currently, we build binaries for macOS 10.12 (Sierra) and 10.13 (High Sierra). T
 
 If there are no problems, the installer will be left in the `dist` subdirectory.
 
+[[Log of building installer on macOS 10.12 | Here is a log]] of the entire process as it worked for me in my Parallels 13-based VM for macOS 10.12.
+
 Linux
 -----
 
