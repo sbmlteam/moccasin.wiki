@@ -38,12 +38,15 @@ Windows is less automated at the moment.
     pyinstaller --clean pyinstaller-win32.spec
     ````
 
-If all goes well, the steps above will produce a `.exe` in the `dist` subdirectory. Next comes adjusting the binary and building an installer:
+If all goes well, the steps above will produce a `.exe` in the `dist` subdirectory. Next comes adjusting the binary before building the installer; this is needed because I could not find a way to script this part:
 
 6. Using the Windows file explorer, right-click on the `MOCCASIN.exe` file and select the **Properties** menu option
 7. Switch to the **Compatibility** tab in the Properties panel
 8. Check the checkbox for "Override high DPI scaling behavior" and in the pull-down menu, select **System (Enhanced)**<br><br> 
     ![](https://blogs.windows.com/uploads/2017/03/4-58dee24e8ee4a.jpg)<br>
+
+Once that's done, the last step is actually creating the installer:
+
 9. Run [Innosetup](http://www.jrsoftware.org/isinfo.php), open [dev/installer-builders/windows/innosetup-windows-installer.iss](dev/installer-builders/windows/innosetup-windows-installer.iss), and run it.
 
 The result of this should be an installer for Windows in the `dist` subdirectory.
