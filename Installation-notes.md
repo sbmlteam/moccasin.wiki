@@ -44,3 +44,16 @@ CentOS 7.4 and 7.5 do not preinstall the libraries needed by wxPython, which lea
     sudo yum install gstreamer1-devel gstreamer1-plugins-base-devel
     sudo yum install webkitgtk3-devel
     ```
+
+## macOS
+
+The `python` provided with macOS up to 10.13 (High Sierra) is Python&nbsp;2, therefore you will need to install Python&nbsp;3 and `pip`.  There are many possible approaches.  For example, if you already use [MacPorts](https://www.macports.org) as your package manager, you could use the following sequence of commands:
+```
+sudo port install python34 py34-pip
+sudo port select --set python3 python34
+```
+
+On macOS, it is also necessary to install the [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) command-line tools:
+```
+sudo xcode-select --install
+```
